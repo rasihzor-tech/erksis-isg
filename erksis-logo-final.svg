@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 920" role="img" aria-label="ERKSİS">
+  <rect width="1000" height="920" fill="#fff"/>
+  <defs>
+    <clipPath id="clean"><rect x="0" y="0" width="1000" height="850" rx="0"/></clipPath>
+  </defs>
+  <g clip-path="url(#clean)">
+    <image href="erksis-logo.jpg" x="0" y="0" width="1000" height="920" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+</svg>
