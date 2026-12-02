@@ -1,0 +1,12 @@
+{
+  "name":"ERKSİS ENERJİ Mobil İSG",
+  "short_name":"ERKSİS İSG",
+  "start_url":"/erksis-isg/",
+  "display":"standalone",
+  "background_color":"#ffffff",
+  "theme_color":"#0b7db8",
+  "icons":[
+    {"src":"/erksis-isg/apple-touch-icon-v43.png","sizes":"180x180","type":"image/png"},
+    {"src":"/erksis-isg/icon-192-v43.png","sizes":"192x192","type":"image/png"}
+  ]
+}
