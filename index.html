@@ -1,7 +1,90 @@
 <!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><meta name="theme-color" content="#0b7db8"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ERKSİS İSG"><title>ERKSİS ENERJİ Mobil İSG</title><style>
 *{box-sizing:border-box}:root{--blue:#0b7db8;--blue2:#075f8c;--grey:#7c858d;--bg:#f3f6f9;--border:#d8e2ea;--soft:#eef6fb}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial;background:var(--bg);color:#18222c}header{position:sticky;top:0;z-index:9;background:#fff;color:#18222c;padding:10px 16px;border-bottom:1px solid var(--border);box-shadow:0 2px 12px #00000010}.topbrand{display:flex;align-items:center;gap:12px}.topbrand img{width:58px;height:48px;object-fit:contain;clip-path:inset(0 0 7% 0)}.topbrand b{font-size:18px;color:var(--blue2);letter-spacing:.3px}.topbrand small{display:block;color:#6f7b87;margin-top:2px}main{max-width:960px;margin:auto;padding:14px 12px 90px}.card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 7px 22px rgba(11,125,184,.07)}.hero{background:linear-gradient(135deg,#ffffff,#edf6fb);color:#18222c;border:1px solid #d5e8f3}.hero h2{color:var(--blue2)}.mods{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.mod{position:relative;background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;text-align:left;box-shadow:0 4px 16px #0000000a;transition:.18s transform,.18s box-shadow}.mod:active{transform:scale(.985)}.mod span{font-size:27px}.mod b{display:block;color:var(--blue2);margin-top:7px;font-size:15px}.mod .arrow{position:absolute;right:14px;top:14px;color:#8aa1b2;font-size:18px}.sectionTitle{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:18px 2px 8px}.sectionTitle h3{margin:0;color:#263746;font-size:17px}.sectionTitle small{color:#7a8995}.dashboard{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}.kpi{background:#fff;border:1px solid var(--border);border-radius:16px;padding:14px;box-shadow:0 4px 16px #00000008}.kpi .ico{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:var(--soft);font-size:18px}.kpi .num{font-size:25px;font-weight:850;color:#1f3443;margin-top:10px}.kpi .lbl{font-size:11px;color:#75838e;margin-top:2px}.dashgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:12px}.chartCard{background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;box-shadow:0 4px 16px #00000008}.chartHead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.chartHead b{color:#263746}.barrow{display:grid;grid-template-columns:86px 1fr 26px;gap:9px;align-items:center;margin:9px 0;font-size:12px}.bartrack{height:9px;background:#edf2f5;border-radius:999px;overflow:hidden}.barfill{height:100%;background:linear-gradient(90deg,var(--blue),var(--blue2));border-radius:999px}.donutWrap{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap}.donut{width:130px;height:130px;border-radius:50%;position:relative}.donut:after{content:"";position:absolute;inset:22px;background:#fff;border-radius:50%;box-shadow:inset 0 0 0 1px #eef1f3}.donutCenter{position:absolute;inset:0;display:grid;place-items:center;z-index:2;text-align:center;font-weight:800;color:#263746;font-size:20px}.donutCenter small{display:block;font-size:10px;font-weight:600;color:#7b8892}.legend{min-width:135px}.legend div{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;margin:8px 0}.dot{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:6px}.recentCard .hist{background:#fbfcfd;border-color:#e5ebf0}.muted{font-size:12px;color:#6c7884}.grid,.checks,.sigs{display:grid;grid-template-columns:1fr 1fr;gap:9px}label{display:block;font-size:13px;font-weight:650}input,select,textarea{width:100%;padding:10px;border:1px solid #b9c4cf;border-radius:9px;margin-top:5px;font:inherit}textarea{min-height:82px}.checks label{display:flex;gap:7px;align-items:flex-start;border:1px solid #d9e1e8;border-radius:9px;padding:8px;font-weight:500}.checks input{width:auto;margin:2px 0}.btn{border:0;border-radius:9px;padding:10px 12px;font-weight:750}.pri{background:#0b7db8;color:#fff}.sec{background:#e7f1f8;color:#0b7db8}.ghost{background:white;color:#0b7db8;border:1px solid #d9e1e8}.actions{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;position:sticky;bottom:8px}.photos{display:grid;grid-template-columns:1fr 1fr;gap:8px}.photos img{width:100%;height:150px;object-fit:cover;border-radius:8px}.sig{width:100%;height:130px;border:1px dashed #95a1ad;border-radius:8px;touch-action:none}.hidden{display:none}.hist{border:1px solid #d9e1e8;border-radius:9px;padding:9px;margin:7px 0}.hist small{display:block;color:#6c7884;margin:3px 0 6px}@media(max-width:650px){.grid,.checks,.sigs{grid-template-columns:1fr}.mods{grid-template-columns:1fr 1fr}.dashboard{grid-template-columns:1fr 1fr}.dashgrid{grid-template-columns:1fr}.kpi{padding:12px}.kpi .num{font-size:22px}.mod{padding:13px}.mod .muted{font-size:11px}.mod span{font-size:24px}.actions{grid-template-columns:1fr 1fr}.actions .new{grid-column:1/-1}.topbrand img{width:52px}.hero img{width:90px!important}}
-.previewOverlay{position:fixed;inset:0;background:#eef3f7;z-index:9999;display:flex;flex-direction:column}.previewOverlay.hidden{display:none}.previewBar{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:10px 12px;background:#fff;border-bottom:1px solid #d8e2ea;box-shadow:0 2px 10px #0001}.previewBar .left{display:flex;gap:8px;align-items:center}.previewFrame{width:100%;flex:1;border:0;background:#fff}.previewTitle{font-weight:800;color:#075f8c;font-size:14px}@media(max-width:650px){.previewBar{position:sticky;top:0}.previewTitle{display:none}}</style></head><body><header><div class="topbrand"><img src="erksis-logo.jpg" alt="ERKSİS logo"><div><b>ERKSİS ENERJİ</b><small>Mobil İSG Saha Uygulaması <span style="opacity:.55">v2.4</span></small></div></div></header><main>
-<section id="home"><div class="card hero"><div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap"><img src="erksis-logo.jpg" alt="ERKSİS logo" style="width:105px;height:82px;object-fit:contain;clip-path:inset(0 0 7% 0)"><div style="flex:1;min-width:220px"><div class="muted" style="font-weight:750;color:#0b7db8;letter-spacing:.5px">SAHA GÜVENLİĞİ YÖNETİM PANELİ</div><h2 style="margin:4px 0 7px">ERKSİS ENERJİ Mobil İSG</h2><div>Güncel saha kayıtlarını, açık aksiyonları ve bildirimleri tek ekrandan takip edin.</div></div></div></div><div id="dashboard" class="dashboard"></div><div class="dashgrid"><div class="chartCard"><div class="chartHead"><b>Kayıt Türü Dağılımı</b><span class="muted">Tüm kayıtlar</span></div><div id="typeChart"></div></div><div class="chartCard"><div class="chartHead"><b>DÖF Durumu</b><span class="muted">Açık / kapanan</span></div><div id="dofChart"></div></div></div><div class="sectionTitle"><h3>İSG Modülleri</h3><small>Yeni kayıt oluştur</small></div><div id="mods" class="mods"></div><div class="sectionTitle"><h3>Son Kayıtlar</h3><small>Son 6 kayıt</small></div><div class="card recentCard" style="margin-top:0"><div id="recent" class="muted">Henüz kayıt yok.</div></div></section><section id="screen" class="hidden"><div class="card"><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ghost" onclick="goHome()">← Ana Menü</button><button class="btn ghost" onclick="history();document.getElementById('history').scrollIntoView({behavior:'smooth'})">📋 Kayıtlara Git</button></div><h3 id="title"></h3><div id="help" class="muted"></div></div><form id="form"><div class="card"><h3>Kayıt Bilgileri</h3><div class="grid"><label>Tarih<input id="date" type="date" required></label><label>Saat<input id="time" type="time" required></label><label>Firma / Alt İşveren<input id="project"></label><label>Çalışma Yeri<input id="location" required></label><label>Düzenleyen / Tespit Eden<input id="observer" required></label><label>Kayıt No<input id="no" readonly></label></div></div>
+
+.corporateHero{position:relative;overflow:hidden;background:linear-gradient(135deg,#ffffff 0%,#f4f9fc 58%,#eaf5fb 100%);border:1px solid #d4e6f1;padding:22px}
+.corporateHero:before{content:"";position:absolute;right:-60px;top:-70px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(11,125,184,.15),rgba(11,125,184,0) 68%)}
+.corporateHero:after{content:"";position:absolute;left:0;bottom:0;width:100%;height:4px;background:linear-gradient(90deg,#0b7db8,#7c858d)}
+.heroTop{position:relative;z-index:1;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.heroLogoWrap{width:122px;height:96px;background:#fff;border:1px solid #dfe9ef;border-radius:20px;display:grid;place-items:center;box-shadow:0 8px 24px rgba(7,95,140,.09)}
+.heroMainLogo{width:104px;height:80px;object-fit:contain;clip-path:inset(0 0 7% 0)}
+.heroText{flex:1;min-width:240px}
+.heroBadge{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:850;letter-spacing:1px;color:#075f8c;background:#eaf5fb;border:1px solid #cfe6f3;padding:7px 11px;border-radius:999px;margin-bottom:10px}
+.heroText h1{margin:0;color:#075f8c;font-size:30px;line-height:1.05;letter-spacing:.3px}
+.heroText h2{margin:6px 0 10px;color:#415566;font-size:18px;font-weight:700}
+.heroText p{margin:0;color:#5c6c79;font-size:14px;line-height:1.6;max-width:650px}
+.heroMiniStats{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.miniStat{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.9);border:1px solid #dce7ee;border-radius:14px;padding:12px 13px;box-shadow:0 4px 14px rgba(0,0,0,.035)}
+.miniIcon{width:36px;height:36px;border-radius:11px;background:#edf6fb;display:grid;place-items:center;font-size:18px;flex:0 0 auto}
+.miniStat b{display:block;color:#075f8c;font-size:13px;margin-bottom:2px}
+.miniStat span{display:block;color:#71808c;font-size:11px}
+.eyebrow{font-size:10px;letter-spacing:1px;font-weight:850;color:#7c8a95;margin-bottom:3px}
+.sectionTitle{align-items:center;margin-top:22px}
+.sectionTitle h3{color:#1e3546;font-size:18px}
+.mods{gap:12px}
+.mod{min-height:118px;border-color:#dbe5ec;background:linear-gradient(180deg,#fff,#fbfdfe)}
+.mod:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;border-radius:16px 0 0 16px;background:linear-gradient(#0b7db8,#75b9da)}
+.mod b{font-size:14px}
+.mod .muted{line-height:1.4;margin-top:3px}
+.analyticsTitle{margin-top:28px;padding-top:16px;border-top:1px solid #dce4ea}
+.chartCard{border-color:#dbe5ec}
+.chartHead b{font-size:15px}
+.chartSub{font-size:11px;color:#7a8792;margin-top:2px}
+.chartPill{font-size:10px;font-weight:800;color:#0b7db8;background:#eaf5fb;border:1px solid #d5eaf5;padding:4px 7px;border-radius:999px}
+.kpi{border-color:#dbe5ec;background:linear-gradient(180deg,#fff,#fbfdfe)}
+.kpi .num{color:#075f8c}
+.recentCard{border-color:#dbe5ec}
+@media(max-width:650px){
+  .corporateHero{padding:17px}
+  .heroTop{gap:14px}
+  .heroLogoWrap{width:100px;height:82px;border-radius:17px}
+  .heroMainLogo{width:86px;height:66px}
+  .heroText h1{font-size:25px}
+  .heroText h2{font-size:15px}
+  .heroText p{font-size:13px}
+  .heroMiniStats{grid-template-columns:1fr 1fr 1fr;gap:7px}
+  .miniStat{display:block;padding:10px;text-align:center}
+  .miniIcon{margin:0 auto 6px;width:32px;height:32px}
+  .miniStat b{font-size:11px}
+  .miniStat span{font-size:9px}
+}
+.previewOverlay{position:fixed;inset:0;background:#eef3f7;z-index:9999;display:flex;flex-direction:column}.previewOverlay.hidden{display:none}.previewBar{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:10px 12px;background:#fff;border-bottom:1px solid #d8e2ea;box-shadow:0 2px 10px #0001}.previewBar .left{display:flex;gap:8px;align-items:center}.previewFrame{width:100%;flex:1;border:0;background:#fff}.previewTitle{font-weight:800;color:#075f8c;font-size:14px}@media(max-width:650px){.previewBar{position:sticky;top:0}.previewTitle{display:none}}</style></head><body><header><div class="topbrand"><img src="erksis-logo.jpg" alt="ERKSİS logo"><div><b>ERKSİS ENERJİ</b><small>Mobil İSG Saha Uygulaması <span style="opacity:.55">v2.5</span></small></div></div></header><main>
+<section id="home">
+<div class="card hero corporateHero">
+  <div class="heroTop">
+    <div class="heroLogoWrap"><img src="erksis-logo.jpg" alt="ERKSİS logo" class="heroMainLogo"></div>
+    <div class="heroText">
+      <div class="heroBadge">KURUMSAL İSG YÖNETİM SİSTEMİ</div>
+      <h1>ERKSİS ENERJİ</h1>
+      <h2>Mobil İş Sağlığı ve Güvenliği Uygulaması</h2>
+      <p>Saha kayıtlarını hızlı oluşturun, fotoğraf ve imza ile belgeleyin, PDF çıktıları alın ve İSG süreçlerini tek ekrandan yönetin.</p>
+    </div>
+  </div>
+  <div class="heroMiniStats">
+    <div class="miniStat"><div class="miniIcon">⚡</div><div><b>Hızlı Kayıt</b><span>Sahada mobil kullanım</span></div></div>
+    <div class="miniStat"><div class="miniIcon">📷</div><div><b>Fotoğraf + İmza</b><span>Tek formda belgeleme</span></div></div>
+    <div class="miniStat"><div class="miniIcon">📄</div><div><b>PDF Çıktı</b><span>Kurumsal arşivleme</span></div></div>
+  </div>
+</div>
+
+<div class="sectionTitle"><div><div class="eyebrow">SAHA OPERASYONLARI</div><h3>İSG Modülleri</h3></div><small>Yeni kayıt oluştur</small></div>
+<div id="mods" class="mods"></div>
+
+<div class="sectionTitle"><div><div class="eyebrow">GÜNCEL HAREKETLER</div><h3>Son Kayıtlar</h3></div><small>Son 6 kayıt</small></div>
+<div class="card recentCard" style="margin-top:0"><div id="recent" class="muted">Henüz kayıt yok.</div></div>
+
+<div class="sectionTitle analyticsTitle"><div><div class="eyebrow">YÖNETİM RAPORLAMA</div><h3>İSG Yönetim Özeti</h3></div><small>Genel görünüm</small></div>
+<div id="dashboard" class="dashboard"></div>
+<div class="dashgrid">
+  <div class="chartCard">
+    <div class="chartHead"><div><b>Kayıt Türü Dağılımı</b><div class="chartSub">Modüllere göre toplam kayıt</div></div><span class="chartPill">Canlı</span></div>
+    <div id="typeChart"></div>
+  </div>
+  <div class="chartCard">
+    <div class="chartHead"><div><b>DÖF Durumu</b><div class="chartSub">Açık ve tamamlanan faaliyetler</div></div><span class="chartPill">Canlı</span></div>
+    <div id="dofChart"></div>
+  </div>
+</div>
+</section><section id="screen" class="hidden"><div class="card"><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ghost" onclick="goHome()">← Ana Menü</button><button class="btn ghost" onclick="history();document.getElementById('history').scrollIntoView({behavior:'smooth'})">📋 Kayıtlara Git</button></div><h3 id="title"></h3><div id="help" class="muted"></div></div><form id="form"><div class="card"><h3>Kayıt Bilgileri</h3><div class="grid"><label>Tarih<input id="date" type="date" required></label><label>Saat<input id="time" type="time" required></label><label>Firma / Alt İşveren<input id="project"></label><label>Çalışma Yeri<input id="location" required></label><label>Düzenleyen / Tespit Eden<input id="observer" required></label><label>Kayıt No<input id="no" readonly></label></div></div>
 <div class="card"><h3>İlgili Kişi / Çalışan</h3><div class="grid"><label>Ad Soyad<input id="employee"></label><label>Görevi<input id="role"></label></div></div><div id="dynamic"></div>
 <div class="card"><h3>Fotoğraflar</h3><div class="muted">En fazla 6 fotoğraf. Kamera ile çekebilir veya galeriden mevcut fotoğraf seçebilirsin.</div><br><div style="display:flex;gap:8px;flex-wrap:wrap"><label class="btn pri" style="display:inline-block">📷 Kamera ile Çek<input id="photoCamera" type="file" accept="image/*" capture="environment" hidden></label><label class="btn sec" style="display:inline-block">🖼️ Galeriden Seç<input id="photoGallery" type="file" accept="image/*" multiple hidden></label></div><div id="photos" class="photos" style="margin-top:10px"></div></div>
 <div class="card"><h3>İmzalar</h3><div class="sigs"><div><label>İlgili Kişi Ad Soyad<input id="sigEmployeeName" placeholder="İlgili kişi adı soyadı"></label><br><b>İlgili Kişi İmzası</b><canvas id="sig1" class="sig" width="700" height="220"></canvas><button type="button" class="btn ghost" onclick="clearSig('sig1')">Temizle</button></div><div><label>Düzenleyen Ad Soyad<input id="sigObserverName" placeholder="Düzenleyen adı soyadı"></label><br><b>Düzenleyen İmzası</b><canvas id="sig2" class="sig" width="700" height="220"></canvas><button type="button" class="btn ghost" onclick="clearSig('sig2')">Temizle</button></div></div><label style="margin-top:10px"><input id="refuse" type="checkbox" style="width:auto"> İmzadan imtina etti / imza alınamadı</label></div>
